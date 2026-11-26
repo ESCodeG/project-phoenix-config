@@ -82,7 +82,16 @@
       "system_id": null,
       "activation_timestamp": null,
       "reset_count": 0
+    },
+    "M9XG9R9RSKHXYVQD": {
+      "generated_date": "2026-11-26T15:39:06.448Z",
+      "client_ref": "Alessandra",
+      "license_type": "demo",
+      "active": false,
+      "system_id": null,
+      "activation_timestamp": null,
+      "reset_count": 0
     }
   },
-  "last_updated": "2026-11-05T13:06:41.828Z"
+  "last_updated": "2026-11-26T15:39:06.448Z"
 }
