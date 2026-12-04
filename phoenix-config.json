@@ -15,10 +15,10 @@
       "generated_date": "2025-06-27T14:55:24.505517Z",
       "client_ref": "Tullio-PC2",
       "license_type": "demo",
-      "active": true,
-      "system_id": "49716A074F29229E",
-      "activation_timestamp": "2026-11-05T14:07:11.143926",
-      "reset_count": 2
+      "active": false,
+      "system_id": null,
+      "activation_timestamp": null,
+      "reset_count": 3
     },
     "BQGS7X768YBHDQHC": {
       "generated_date": "2025-06-27T14:55:24.505517Z",
@@ -93,5 +93,5 @@
       "reset_count": 0
     }
   },
-  "last_updated": "2026-11-26T15:39:06.448Z"
+  "last_updated": "2026-12-04T09:55:10.243Z"
 }
