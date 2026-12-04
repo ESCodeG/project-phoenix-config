@@ -105,9 +105,9 @@
       "generated_date": "2026-12-04T09:56:24.203Z",
       "client_ref": "Tullio",
       "license_type": "professional",
-      "active": false,
-      "system_id": null,
-      "activation_timestamp": null,
+      "active": true,
+      "system_id": "CE363E4F746D3167",
+      "activation_timestamp": "2026-12-04T10:56:34.550450",
       "reset_count": 0
     }
   },
