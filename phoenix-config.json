@@ -100,7 +100,16 @@
       "system_id": null,
       "activation_timestamp": null,
       "reset_count": 0
+    },
+    "U6ZQZMZJ6L3SE64Y": {
+      "generated_date": "2026-12-04T09:56:24.203Z",
+      "client_ref": "Tullio",
+      "license_type": "professional",
+      "active": false,
+      "system_id": null,
+      "activation_timestamp": null,
+      "reset_count": 0
     }
   },
-  "last_updated": "2026-12-04T09:55:57.608Z"
+  "last_updated": "2026-12-04T09:56:24.203Z"
 }
